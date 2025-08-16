@@ -1,0 +1,6 @@
+.list::-webkit-scrollbar{
+    display: none;
+}
+.taskitem::-webkit-scrollbar{
+    display: none;
+}
